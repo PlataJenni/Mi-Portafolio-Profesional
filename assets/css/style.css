@@ -1,0 +1,450 @@
+/* --- Variables --- */
+:root {
+    --bg-light: #FFFFFF;
+    --text-dark: #333333;
+    --accent: #FFD6BA; /* Melocotón */
+    --primary: #A3DC9A; /* Verde suave */
+    --secondary-lime: #DEE791;
+    --secondary-yellow: #FFF9BD;
+    --font-headings: 'Montserrat', sans-serif;
+    --font-body: 'Lato', sans-serif;
+    --shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* --- Reset y Estilos Base --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-dark);
+    background-color: var(--bg-light);
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-headings);
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+/* --- Header y Navegación --- */
+.main-header {
+    background: var(--bg-light);
+    padding: 1.5rem 0;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-headings);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.main-nav a {
+    color: var(--text-dark);
+    font-weight: 700;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+}
+
+/* --- Hero Section --- */
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 80vh;
+    gap: 3rem;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+}
+
+.hero-text h2 {
+    font-size: 1.5rem;
+    color: var(--text-dark);
+    opacity: 0.8;
+    margin-bottom: 1.5rem;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+.hero-image {
+    flex-basis: 40%;
+    text-align: center;
+}
+
+.hero-image img {
+    max-width: 100%;
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    box-shadow: var(--shadow);
+    border: 5px solid white;
+}
+
+/* --- Botones --- */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: var(--accent);
+    color: var(--text-dark);
+    border: 2px solid var(--accent);
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    border-color: var(--accent);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--text-dark);
+    border: 2px solid #ddd;
+}
+
+.btn-secondary:hover {
+    background-color: var(--text-dark);
+    color: white;
+    border-color: var(--text-dark);
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+/* --- Estilos Generales de Página --- */
+.page-section {
+    padding: 5rem 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto 3rem auto;
+}
+
+/* --- Sobre Mí --- */
+.about-content {
+    max-width: 800px;
+    margin: 2rem auto;
+    text-align: justify;
+}
+
+#skills {
+    background-color: #f9f9f9;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.skill-category {
+    background: var(--bg-light);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.skill-category h3 {
+    border-bottom: 2px solid var(--primary);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.skill-category ul {
+    list-style: none;
+    margin-top: 1rem;
+}
+
+.skill-category li {
+    padding: 0.5rem 0;
+}
+
+/* --- Proyectos --- */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.project-card {
+    background: var(--bg-light);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+.card-content h3 {
+    font-size: 1.3rem;
+}
+
+.card-content p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.technologies span {
+    display: inline-block;
+    background-color: #eee;
+    padding: 0.3rem 0.8rem;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    margin: 0.5rem 0.5rem 0 0;
+}
+
+/* --- Contacto --- */
+.text-center {
+    text-align: center;
+}
+
+.contact-text {
+    font-size: 1.2rem;
+}
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* --- Footer --- */
+.main-footer {
+    background: var(--text-dark);
+    color: #eee;
+    padding: 2rem 0;
+}
+
+.main-footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-footer a {
+    color: #eee;
+    margin-left: 1.5rem;
+}
+.main-footer a:hover {
+    color: var(--primary);
+}
+
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .main-header .container, .main-footer .container, #hero {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    #hero {
+        padding: 3rem 0;
+        text-align: center;
+    }
+    .hero-text h1 { font-size: 2.5rem; }
+    .hero-buttons { justify-content: center; }
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* --- Estilos para el Logotipo en el Header --- */
+.logo img {
+    height: 85px; /* Ajusta esta altura si lo necesitas */
+    width: auto;  /* Mantiene la proporción original */
+    vertical-align: middle; /* Alinea la imagen con el texto del menú */
+}
+/* --- Estilos para la Tarjeta de Proyecto como Enlace --- */
+.project-card-link {
+    text-decoration: none;
+    color: inherit; /* Hereda el color del texto para no verse azul */
+    display: block; /* Permite que el enlace ocupe todo el espacio de la tarjeta */
+}
+
+/* --- Estilos para Página de Detalle de Proyecto --- */
+.project-detail-page {
+    padding: 4rem 0;
+}
+
+.project-detail-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.project-detail-header h1 {
+    font-size: 3rem;
+}
+
+.project-role {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #555;
+}
+
+.project-detail-layout {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr; /* Columna principal más ancha */
+    gap: 3rem;
+    align-items: flex-start;
+}
+
+.project-main-content h3 {
+    font-size: 1.8rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--primary);
+    padding-bottom: 0.5rem;
+}
+.project-main-content h3:first-child {
+    margin-top: 0;
+}
+
+.project-gallery {
+    margin-top: 2rem;
+}
+
+.project-gallery img {
+    width: 100%;
+    margin-bottom: 1.5rem;
+    border-radius: 5px;
+    box-shadow: var(--shadow);
+    border: 1px solid #eee;
+}
+
+.project-sidebar .sidebar-box {
+    background: #f9f9f9;
+    padding: 2rem;
+    border-radius: 10px;
+    position: sticky; /* Se queda fijo al hacer scroll */
+    top: 120px; /* Espacio desde el header */
+}
+
+.project-sidebar h4 {
+    font-family: var(--font-headings);
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.project-sidebar ul {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+.project-sidebar li {
+    padding: 0.5rem;
+    border-bottom: 1px solid #eee;
+}
+
+.btn-github {
+    background-color: #333;
+    color: #fff;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+.btn-github:hover {
+    background-color: #555;
+}
+
+.github-note {
+    font-size: 0.85rem;
+    color: #777;
+    text-align: center;
+}
+
+.back-to-projects {
+    display: inline-block;
+    margin-top: 3rem;
+    font-weight: 700;
+}
+
+/* --- Media Query para Detalle de Proyecto en Móviles --- */
+@media (max-width: 900px) {
+    .project-detail-layout {
+        grid-template-columns: 1fr; /* Una sola columna */
+    }
+}

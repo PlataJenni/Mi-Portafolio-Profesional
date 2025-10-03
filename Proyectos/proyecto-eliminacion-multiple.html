@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto: Eliminación Múltiple de Promociones | JDPL</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <a href="../index.html" class="logo"><img src="../assets/images/logotipo.png" alt="Logotipo de Jennifer Plata">Jennifer Dennice Plata Lozada</a>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../sobre-mi.html">Sobre Mí</a></li>
+                    <li><a href="proyectos.html" class="active">Proyectos</a></li>
+                    <li><a href="../contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="project-detail-page">
+        <section class="container">
+            <div class="project-detail-header">
+                <h1>Mejora de Eficiencia con Eliminación Múltiple</h1>
+                <p class="project-role"><strong>Rol:</strong> Desarrolladora Full-Stack</p>
+            </div>
+
+            <div class="project-detail-layout">
+                <div class="project-main-content">
+                    <h3>El Desafío</h3>
+                    <p>El sistema de gestión de promociones carecía de una funcionalidad para gestionar registros en lote. La eliminación de promociones obsoletas se hacía una por una, un proceso lento, repetitivo y propenso a errores. Se necesitaba optimizar el tiempo y reducir el esfuerzo manual del personal encargado.</p>
+                    
+                    <h3>Mi Solución</h3>
+                    <p>Implementé una solución integral full-stack. En la base de datos, diseñé un procedimiento almacenado en SQL Server que aceptaba una lista de IDs para una eliminación atómica y de alto rendimiento. En el backend, desarrollé un nuevo endpoint en la API de Node.js para procesar la solicitud. En el frontend, modifiqué la interfaz de Angular para añadir checkboxes a la tabla, gestionando el estado de selección y la comunicación con el nuevo endpoint para realizar la eliminación múltiple de forma segura e intuitiva.</p>
+
+                    <h3>Galería de Proyecto</h3>
+                    <div class="project-gallery">
+                        <img src="../assets/images/promo-multiple-tabla.png" alt="Tabla de promociones con funcionalidad de selección múltiple">
+                        <img src="../assets/images/promo-multiple-modal.png" alt="Modal de notificación al usuario (SweetAlert2)">
+                    </div>
+                </div>
+
+                <aside class="project-sidebar">
+                    <div class="sidebar-box">
+                        <h4>Tecnologías Utilizadas</h4>
+                        <ul>
+                            <li>Angular & TypeScript</li>
+                            <li>Node.js & Express.js</li>
+                            <li>Microsoft SQL Server</li>
+                            <li>T-SQL (Procedimientos Almacenados)</li>
+                            <li>HTML5 & SCSS</li>
+                            <li>SweetAlert2</li>
+                        </ul>
+                        <a href="#" class="btn btn-github">Ver en GitHub</a>
+                        <p class="github-note">Nota: Este es un proyecto interno y el repositorio es privado.</p>
+                    </div>
+                </aside>
+            </div>
+            <a href="proyectos.html" class="back-to-projects">← Volver a Proyectos</a>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container"><p>&copy; 2025 Jennifer Dennice Plata Lozada. Todos los derechos reservados.</p></div>
+    </footer>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
